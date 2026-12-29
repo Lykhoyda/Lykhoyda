@@ -1,6 +1,8 @@
 # Anton Lykhoyda
 
-> Senior Software Engineer | AI Engineering, 11+ years. Based in Berlin. I build developer tools for the agentic era.
+> **AI Engineer building tools and apps.**
+>
+> Senior Frontend Engineer | AI Tooling & React Native at Getsafe. In software since 2015, based in Berlin, Germany.
 
 [![Website](https://img.shields.io/badge/anton--lykhoyda.vercel.app-000?style=flat-square&logo=vercel&logoColor=white)](https://anton-lykhoyda.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anton-lykhoyda/)
@@ -9,14 +11,16 @@
 
 ---
 
-### Now
+### Full-time job
 
-Senior Frontend Engineer, React Native, at [Getsafe](https://www.hellogetsafe.com/), a Berlin-based digital insurance platform. I build internal AI tools and React Native features for the Getsafe apps.
+I work full time at [Getsafe](https://www.hellogetsafe.com/) in Berlin as a Senior Frontend Engineer. I develop internal AI tools, automate engineering and team processes, and build customer-facing features for Getsafe's insurance apps in React Native and for its website.
 
-### Building
+### Open source
 
-- [**QaReN**](https://github.com/Lykhoyda/QaReN) (QA for React Native). A QA engineer for your coding agent. It tests each React Native change on a simulator and tells you PASS or FAIL, with video proof.
-- [**ask-llm**](https://github.com/Lykhoyda/ask-llm). An MCP (Model Context Protocol) server and CLI for second opinions from Codex, Claude, Gemini, Grok, and local Ollama models.
+Alongside my job, I create open-source tools that make coding agents verifiable.
+
+- [**QaReN**](https://github.com/Lykhoyda/QaReN) (QA for React Native, MIT). A QA engineer for coding agents: it tests each React Native change in the real app on an iOS simulator or Android device and returns PASS or FAIL with evidence.
+- [**ask-llm**](https://github.com/Lykhoyda/ask-llm). A multi-provider MCP (Model Context Protocol) server and CLI for cross-model code review, with Codex, Claude, Antigravity, Grok and local Ollama models.
 
 ### Before
 
@@ -34,4 +38,4 @@ Past side projects: [pi-cursor-subscription](https://github.com/Lykhoyda/pi-curs
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
-Interested in agentic development workflows, automation, and developer experience.
+My focus now is AI-assisted process automation and testing.
